@@ -1,4 +1,5 @@
 status codes for response functions
+
 1. logIn
     * 200 OK
     * 404 Not found
