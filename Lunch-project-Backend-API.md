@@ -23,7 +23,7 @@ status codes for response functions
     * 500 Server error
 
 5. addOrder
-    * 204 No content, OK
+    * 200 OK
     * 401 Unauthorized
     * 403 Forbidden (place not supported)
     * 404 No found
@@ -53,7 +53,7 @@ status codes for response functions
     * 404 Not found
     * 500 Server error
 
-10. getOrders
+10. getCustomers
     * 200 OK
     * 204 No content, OK
     * 404 Not found
@@ -61,7 +61,6 @@ status codes for response functions
 
 11. getOrders
     * 200 OK
-    * 204 No content, OK
     * 404 Not found
     * 500 Server error
 
