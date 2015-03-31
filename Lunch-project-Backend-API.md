@@ -40,7 +40,7 @@ status codes for response functions
     * 200 OK
     * 404 Not found
     * 500 Server error
-    responce body [{"placeID":"","userID":""}]
+    responce body [{"placeName":"","userName":""}]
 
 8. becomeDistributor
     * 204 No content, OK
