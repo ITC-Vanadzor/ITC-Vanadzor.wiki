@@ -40,6 +40,7 @@ status codes for response functions
     * 200 OK
     * 404 Not found
     * 500 Server error
+
     responce body [{"placeName":"","userName":""}]
 
 8. becomeDistributor
@@ -53,6 +54,7 @@ status codes for response functions
     * 204 No content, OK
     * 404 Not found
     * 500 Server error
+
     responce body [{"product":"","count":""}]
 
 10. getCustomers
@@ -60,12 +62,14 @@ status codes for response functions
     * 204 No content, OK
     * 404 Not found
     * 500 Server error
+
     responce body [{"userID":"","userName":""}]
 
 11. getOrders
     * 200 OK
     * 404 Not found
     * 500 Server error
+
     responce body [{"userID":"","product":"","count":""}]
 
 12. logOut
