@@ -1,15 +1,15 @@
 status codes for response functions
 
 1. logIn
-JSON request: {"email": "karen@gmail.com", "password": "karen"}
-JSON response: 
+* JSON request: {"email": "karen@gmail.com", "password": "karen"}
+* JSON response: 
     * 200 OK
     * 404 Not found
     * 500 Server error
 
 2. getOrderList
-JSON request: {"sessionId": "2"}
-JSON response: TODO  
+* JSON request: {"sessionId": "2"}
+* JSON response: TODO  
     * 200 OK
     * 204 No content, OK
     * 401 Unauthorized
