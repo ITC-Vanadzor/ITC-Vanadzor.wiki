@@ -93,7 +93,7 @@ status codes for response functions
 11. getOrders
 >JSON request: {"sessionId": "2"}
 ***
->JSON response: [{"userID":"","product":"","count":""}] 
+>JSON response: [{"productName":"","count":""}] 
     * 200 OK
     * 404 Not found
     * 500 Server error
