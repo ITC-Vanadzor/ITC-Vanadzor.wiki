@@ -28,17 +28,17 @@ status codes for response functions
     * 500 Server error
 
 4. getProducts
-> JSON request: {"placeId":"2", "inputStr":"ttv"}
+> JSON request: "{"placeId":"2", "inputStr":"ttv"}"
 ***
-> JSON response: "[{"produ
+> JSON response: "[{"productId":1, "productName":"qyabab"}...]"
     * 200 OK
     * 404 Not found
     * 500 Server error
 
 5. addOrder
->JSON request: {"sessionId":"2","placeId":"14","productId":"1","count":"2"}
+>JSON request: "{"sessionId":"2","placeId":"14","productId":"1","count":"2"}"
 ***
->JSON response:  TODO
+>JSON response:  "{"orderId":1}"
     * 200 OK
     * 401 Unauthorized
     * 403 Forbidden (place not supported)
@@ -46,9 +46,9 @@ status codes for response functions
     * 500 Server error
 
 6. deleteOrder
->JSON request: {"sessionId":"2","orderId":"14"}
+>JSON request: "{"sessionId":"2","orderId":"14"}"
 ***
->JSON response:  TODO
+>JSON response:  
     * 204 No content, OK
     * 401 Unauthorized
     * 403 Forbidden (time out)
@@ -58,50 +58,50 @@ status codes for response functions
 7. getDistributors
 >JSON request: 
 ***
->JSON response:  [{"placeName":"","userName":""}]
+>JSON response:  "[{"placeId":1, "placeName":"Tashir","nameId":1, "name":"Hrach"},...]"
     * 200 OK
     * 404 Not found
     * 500 Server error
 
 8. becomeDistributor
->JSON request: {"sessionId":"2","placeId":"14"}
+>JSON request: "{"sessionId":"2","placeId":"14"}"
 ***
->JSON response:  TODO
+>JSON response: 
     * 204 No content, OK
     * 401 Unauthorized
     * 409 Conflict
     * 500 Server error
 
 9. getProducts 
->JSON request: {"placeId":"2"}
+>JSON request: "{"placeId":"2"}"
 ***
->JSON response:  [{"productName":"","count":""}]
+>JSON response:  "[{"productName":"qyabab","productId":1,"count":1}, ...]"
     * 200 OK
     * 204 No content, OK
     * 404 Not found
     * 500 Server error
 
 10. getCustomers
->JSON request: TODO
+>JSON request: "{"placeId":1}"
 ***
->JSON response: [{"userId":"","userName":""}] 
+>JSON response: "[{"userId":1,"userName":"Hrach"}, ...]" 
     * 200 OK
     * 204 No content, OK
     * 404 Not found
     * 500 Server error
 
 11. getOrders
->JSON request: {"sessionId": "2"}
+>JSON request: {"placeId":1, "userId":2}
 ***
->JSON response: [{"productName":"","count":""}] 
+>JSON response: "[{"productName":"qyabab","count":1}, ...]" 
     * 200 OK
     * 404 Not found
     * 500 Server error
 
 12. logOut
->JSON request: {"sessionId": "2"}
+>JSON request: "{"sessionId": "2"}"
 ***
->JSON response:  TODO
+>JSON response: 
     * 204 No content, OK
     * 404 Not found
     * 500 Server error
