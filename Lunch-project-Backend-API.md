@@ -3,7 +3,7 @@ status codes for response functions
 1. logIn
 > JSON request: {"email": "karen@gmail.com", "password": "karen"} 
 ***
-> JSON response: TODO 
+> JSON response: 2 
     * 200 OK
     * 404 Not found
     * 500 Server error
