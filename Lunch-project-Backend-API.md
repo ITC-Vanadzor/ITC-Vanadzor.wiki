@@ -75,7 +75,7 @@ status codes for response functions
 9. getProducts 
 >JSON request: {"placeId":"2"}
 ***
->JSON response:  [{"product":"","count":""}]
+>JSON response:  [{"productName":"","count":""}]
     * 200 OK
     * 204 No content, OK
     * 404 Not found
@@ -84,7 +84,7 @@ status codes for response functions
 10. getCustomers
 >JSON request: TODO
 ***
->JSON response: [{"userID":"","userName":""}] 
+>JSON response: [{"userId":"","userName":""}] 
     * 200 OK
     * 204 No content, OK
     * 404 Not found
