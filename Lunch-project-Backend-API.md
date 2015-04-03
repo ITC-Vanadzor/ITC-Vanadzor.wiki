@@ -1,17 +1,17 @@
 status codes for response functions
 
 1. logIn
-> JSON request: {"email": "karen@gmail.com", "password": "karen"} 
+> JSON request: "{"email": "karen@gmail.com", "password": "karen"}" 
 ***
-> JSON response: {"sessionId": "2"}
+> JSON response: "{"sessionId": 2}"
     * 200 OK
     * 404 Not found
     * 500 Server error
 
 2. getOrderList
-> JSON request: {"sessionId": "2"}
+> JSON request: "{"sessionId": 2}"
 ***
-> JSON response: TODO  
+> JSON response: "[{"orderId":1, "placeId":1, "placeName":"Valod", "productId":1, "productName":"qyabab", "count":1, "stautus":"TODO"}, ...]"
     * 200 OK
     * 204 No content, OK
     * 401 Unauthorized
@@ -21,7 +21,7 @@ status codes for response functions
 3. getPlaces
 > JSON request: 
 ***
-> JSON response:  [{"placeId":1,"placeName":"Tashir"},{"placeId":2,"placeName":"Smile"},{"placeId":3,"placeName":"Lav Tex"},{"placeId":4,"placeName":"Hamov Patar"},{"placeId":5,"placeName":"Tutto Pizza"},{"placeId":6,"placeName":"Bistro"}]
+> JSON response:  "[{"placeId":1,"placeName":"Tashir"},...]"
 
     * 200 OK
     * 404 Not found
@@ -30,7 +30,7 @@ status codes for response functions
 4. getProducts
 > JSON request: {"placeId":"2", "inputStr":"ttv"}
 ***
-> JSON response: TODO 
+> JSON response: "[{"produ
     * 200 OK
     * 404 Not found
     * 500 Server error
