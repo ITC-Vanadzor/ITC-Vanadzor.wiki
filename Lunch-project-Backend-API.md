@@ -32,6 +32,7 @@ status codes for response functions
 ***
 > JSON response: "[{"productId":1, "productName":"qyabab"}...]"
     * 200 OK
+    * 204 No content, OK
     * 404 Not found
     * 500 Server error
 
